@@ -1,4 +1,4 @@
-const ASSET_VERSION = 65;
+const ASSET_VERSION = 68;
 
 function setCookie(name, value, days) {
 	let expires = "";
@@ -58,39 +58,6 @@ function prefersReducedMotion() {
 
 	document.addEventListener("keydown", function (e) {
 		if (e.key === "Escape") close();
-	});
-})();
-
-(function () {
-	const html = document.documentElement;
-	const btn = document.getElementById("themeBtn");
-	const meta = document.querySelector('meta[name="theme-color"]');
-
-	function paint(theme) {
-		const snake = document.getElementById("snake");
-		html.dataset.theme = theme;
-		if (snake) snake.src = "./static/svg/snake.svg?v=" + ASSET_VERSION;
-		if (meta) meta.setAttribute("content", theme === "Dark" ? "#0a0a0a" : "#101216");
-		setCookie("themeState", theme, 365);
-	}
-
-	let theme = getCookie("themeState");
-	if (theme !== "Dark" && theme !== "Light") theme = "Dark";
-	paint(theme);
-
-	if (!btn) return;
-
-	const flip = function () {
-		theme = theme === "Dark" ? "Light" : "Dark";
-		paint(theme);
-	};
-
-	btn.addEventListener("click", function () {
-		if (document.startViewTransition && !prefersReducedMotion()) {
-			document.startViewTransition(flip);
-			return;
-		}
-		flip();
 	});
 })();
 

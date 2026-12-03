@@ -190,7 +190,7 @@
 	opacity: 0.8;
 	user-select: none;
 	transform: translateY(-62%);
-	filter: invert(var(--invert-light)) drop-shadow(0 2px 7px rgba(0, 0, 0, 0.55));
+	filter: drop-shadow(0 2px 7px rgba(0, 0, 0, 0.55));
 	transition: opacity var(--norm) var(--ease), transform var(--norm) var(--ease);
 }
 

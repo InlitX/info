@@ -16,22 +16,47 @@
 
 #line .focus {
 	position: absolute;
-	left: -4px;
-	top: 6px;
-	width: 7px;
-	height: 7px;
-	border-radius: 50%;
-	background: var(--border-strong);
-	transition: background-color var(--fast) var(--ease), box-shadow var(--fast) var(--ease);
+	left: -0.32rem;
+	top: 0;
+	width: 0.6rem;
+	font-size: 12px;
+	line-height: 1.4;
+	text-align: center;
+	color: var(--fg-dim);
+	background: var(--bg);
+	transition: color var(--fast) var(--ease), text-shadow var(--fast) var(--ease);
+}
+
+#line .focus::before {
+	content: "+";
 }
 
 #line li:first-child .focus {
-	background: var(--accent);
-	box-shadow: 0 0 0 3px var(--accent-soft);
+	color: var(--sky-star);
+	text-shadow: 0 0 8px rgb(214 240 255 / 0.8);
+	animation: twinkle 2.4s ease-in-out infinite;
+}
+
+#line li:first-child .focus::before {
+	content: "*";
 }
 
 #line li:hover .focus {
-	background: var(--fg);
+	color: var(--sky-glow);
+	text-shadow: 0 0 8px rgb(214 240 255 / 0.7);
+}
+
+@keyframes twinkle {
+	0%, 100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.35;
+	}
+}
+
+#line li {
+	border-left-style: dashed;
 }
 
 #line .tlHead {

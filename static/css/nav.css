@@ -27,8 +27,7 @@
 	transition: opacity var(--norm) var(--ease-out);
 }
 
-.nav.stuck::before,
-html[data-theme="Light"] .nav::before {
+.nav.stuck::before {
 	opacity: 1;
 }
 
@@ -137,47 +136,6 @@ html[data-theme="Light"] .nav::before {
 	width: 1.05rem;
 	height: 1.05rem;
 	fill: currentColor;
-}
-
-.themeBtn {
-	margin-left: auto;
-}
-
-.navLinks + .navActions .themeBtn {
-	margin-left: 0;
-}
-
-.ttIcon g circle,
-.ttIcon g path {
-	transform-origin: center;
-	transition: transform 325ms var(--ease-out) 175ms;
-}
-
-.ttIcon :first-child path {
-	transition-property: transform, d;
-	transition-duration: 300ms;
-	transition-timing-function: var(--ease-out);
-}
-
-html[data-theme="Dark"] .ttIcon g circle {
-	transform: scale(1.4);
-	transition-delay: 0s;
-}
-
-html[data-theme="Dark"] .ttIcon g path {
-	transform: scale(0.75);
-	transition-delay: 0s;
-}
-
-html[data-theme="Dark"] .ttIcon :first-child path {
-	d: path("M-14-3h25a10.7 10.7 0 1 0 17 13v30H-5z");
-	transition-delay: 200ms;
-}
-
-@supports not (d: path("")) {
-	html[data-theme="Dark"] .ttIcon :first-child path {
-		transform: translate3d(-14px, 8px, 0);
-	}
 }
 
 .menuBtn {

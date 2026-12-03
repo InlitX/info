@@ -12,24 +12,20 @@
 	background: var(--card);
 	overflow: hidden;
 	transition:
-		border-color 200ms ease-out,
-		background-color 200ms ease-out;
+		border-color 220ms var(--ease),
+		background-color 220ms var(--ease),
+		box-shadow 220ms var(--ease),
+		transform 220ms var(--ease);
 }
 
 .card:hover {
-	border-color: var(--border-strong);
+	border-color: rgb(143 180 255 / 0.28);
 	background: var(--card-hover);
+	box-shadow: 0 22px 50px -34px rgb(47 99 201 / 0.7);
+	transform: translateY(-2px);
 }
 
-html[data-theme="Light"] .card {
-	border-color: rgba(255, 255, 255, 0.06);
-}
-
-html[data-theme="Light"] .card:hover {
-	border-color: rgba(255, 255, 255, 0.2);
-}
-
-html[data-theme="Light"] .cardShot {
+.cardShot {
 	border-bottom-color: rgba(255, 255, 255, 0.06);
 }
 
