@@ -340,3 +340,13 @@ footer {
 		transition-duration: 0.01ms !important;
 	}
 }
+
+.morphShape {
+	transition: d 750ms var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.morphShape {
+		transition: none;
+	}
+}

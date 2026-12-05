@@ -19,10 +19,12 @@
 			root.classList.add("js");
 		})();
 	</script>
-	<link rel="stylesheet" href="./static/css/base.css?v=69">
+	<link rel="preload" href="./static/fonts/JetBrainsMono-400.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="./static/fonts/GasoekOne-latin.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="./static/css/base.css?v=70">
 	<link rel="stylesheet" href="./static/css/nav.css?v=67">
-	<link rel="stylesheet" href="./static/css/hero.css?v=67">
-	<link rel="stylesheet" href="./static/css/sections.css?v=68">
+	<link rel="stylesheet" href="./static/css/hero.css?v=70">
+	<link rel="stylesheet" href="./static/css/sections.css?v=73">
 	<link rel="stylesheet" href="./static/css/player.css?v=65">
 	<link rel="stylesheet" href="./static/css/skills.css?v=65">
 	<link rel="stylesheet" href="./static/css/timeline.css?v=68">
@@ -139,7 +141,7 @@
 								<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
 							</svg>
 						</span>
-						<a target="_blank" rel="noopener" href="https://github.com/InlitX">github.com/InlitX</a>
+						<a target="_blank" rel="noopener" href="https://github.com/InlitX">InlitX</a>
 					</div>
 				</div>
 
@@ -160,7 +162,7 @@
 				</p>
 
 				<div class="heroActions">
-					<img class="ctaNudge" src="./static/img/check-projects.png?v=65" alt="" aria-hidden="true">
+					<img class="ctaNudge" src="./static/img/check-projects.webp?v=69" alt="" aria-hidden="true">
 
 					<a class="btn btnProjects" href="#projects">
 						<svg viewBox="0 -960 960 960" aria-hidden="true">
@@ -317,7 +319,13 @@
 					<a target="_blank" rel="noopener" href="https://github.com/InlitX">github &rarr;</a>
 				</div>
 				<div class="activity">
-					<img id="snake" src="./static/svg/snake.svg?v=66" alt="GitHub contribution graph" decoding="async">
+					<div class="contrib" id="contrib" role="img" aria-label="GitHub contribution graph" data-src="./static/data/contrib.json">
+						<canvas aria-hidden="true"></canvas>
+					</div>
+				</div>
+				<div class="contribFoot">
+					<p class="contribInfo" id="contribInfo" aria-live="polite"></p>
+					<span class="contribLegend" aria-hidden="true">less<i></i><i></i><i></i><i></i><i></i>more</span>
 				</div>
 			</section>
 		</div>
@@ -330,64 +338,8 @@
 				<div class="cardGrid stagger">
 
 					<article class="card">
-						<div class="cardShot fit">
-							<img src="./static/img/projects/obsidian-gallery.png?v=65" alt="Obsidian Gallery - Project thumbnail" loading="lazy" decoding="async">
-						</div>
-						<div class="cardBody">
-							<div class="cardTop">
-								<h3>Obsidian Gallery</h3>
-								<div class="cardLinks">
-									<a target="_blank" rel="noreferrer" href="https://github.com/InlitX/Obsidian-Dashboard-Gallery" aria-label="Obsidian Gallery on GitHub">
-										<svg viewBox="0 0 1024 1024" aria-hidden="true">
-											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-										</svg>
-									</a>
-									<a target="_blank" rel="noreferrer" href="https://obsidian.inlitx.xyz/" aria-label="Obsidian Gallery live site">
-										<svg viewBox="0 -960 960 960" aria-hidden="true">
-											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-										</svg>
-									</a>
-								</div>
-							</div>
-							<p>Dashboard templates for Obsidian. Drop them in a vault and get a home screen that actually looks designed.</p>
-							<div class="cardTech">
-								<img src="./static/icons/obsidian.svg" alt="Obsidian" title="Obsidian">
-								<img src="./static/icons/css.svg" alt="CSS" title="CSS">
-							</div>
-						</div>
-					</article>
-
-					<article class="card">
 						<div class="cardShot">
-							<img src="./static/img/projects/streak.png?v=65" alt="streak - Project thumbnail" loading="lazy" decoding="async">
-						</div>
-						<div class="cardBody">
-							<div class="cardTop">
-								<h3>streak</h3>
-								<div class="cardLinks">
-									<a target="_blank" rel="noreferrer" href="https://github.com/InlitX/streak" aria-label="streak on GitHub">
-										<svg viewBox="0 0 1024 1024" aria-hidden="true">
-											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-										</svg>
-									</a>
-									<a target="_blank" rel="noreferrer" href="https://inlitx.github.io/streak/" aria-label="streak live site">
-										<svg viewBox="0 -960 960 960" aria-hidden="true">
-											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-										</svg>
-									</a>
-								</div>
-							</div>
-							<p>Habit tracker with no account, no ads and no sync. Your streaks stay on your phone, where they belong.</p>
-							<div class="cardTech">
-								<img src="./static/icons/flutter.svg" alt="Flutter" title="Flutter">
-								<img src="./static/icons/dart.svg" alt="Dart" title="Dart">
-							</div>
-						</div>
-					</article>
-
-					<article class="card">
-						<div class="cardShot">
-							<img src="./static/img/projects/gymmane.png?v=65" alt="GymMane - Project thumbnail" loading="lazy" decoding="async">
+							<img src="./static/img/projects/gymmane.webp?v=69" alt="GymMane - Project thumbnail" loading="lazy" decoding="async">
 						</div>
 						<div class="cardBody">
 							<div class="cardTop">
@@ -409,13 +361,43 @@
 							<div class="cardTech">
 								<img src="./static/icons/flutter.svg" alt="Flutter" title="Flutter">
 								<img src="./static/icons/androidstudio.svg" alt="Android Studio" title="Android Studio">
+								<div class="cardStats"><span class="cardStat" title="GitHub stars"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars-gymmane">2k</span></span><span class="cardStat" title="Downloads"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span data-stat="downloads-gymmane">39k</span></span></div>
 							</div>
 						</div>
 					</article>
 
 					<article class="card">
 						<div class="cardShot">
-							<img src="./static/img/projects/inlitx-apps.png?v=68" alt="Inlitx Apps - Project thumbnail" loading="lazy" decoding="async">
+							<img src="./static/img/projects/streak.webp?v=69" alt="streak - Project thumbnail" loading="lazy" decoding="async">
+						</div>
+						<div class="cardBody">
+							<div class="cardTop">
+								<h3>streak</h3>
+								<div class="cardLinks">
+									<a target="_blank" rel="noreferrer" href="https://github.com/InlitX/streak" aria-label="streak on GitHub">
+										<svg viewBox="0 0 1024 1024" aria-hidden="true">
+											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
+										</svg>
+									</a>
+									<a target="_blank" rel="noreferrer" href="https://inlitx.github.io/streak/" aria-label="streak live site">
+										<svg viewBox="0 -960 960 960" aria-hidden="true">
+											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
+										</svg>
+									</a>
+								</div>
+							</div>
+							<p>Habit tracker with no account, no ads and no sync. Your streaks stay on your phone, where they belong.</p>
+							<div class="cardTech">
+								<img src="./static/icons/flutter.svg" alt="Flutter" title="Flutter">
+								<img src="./static/icons/dart.svg" alt="Dart" title="Dart">
+								<div class="cardStats"><span class="cardStat" title="GitHub stars"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars-streak">1.3k</span></span><span class="cardStat" title="Downloads"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span data-stat="downloads-streak">36k</span></span></div>
+							</div>
+						</div>
+					</article>
+
+					<article class="card">
+						<div class="cardShot">
+							<img src="./static/img/projects/inlitx-apps.webp?v=69" alt="Inlitx Apps - Project thumbnail" loading="lazy" decoding="async">
 						</div>
 						<div class="cardBody">
 							<div class="cardTop">
@@ -437,6 +419,36 @@
 							<div class="cardTech">
 								<img src="./static/icons/flutter.svg" alt="Flutter" title="Flutter">
 								<img src="./static/icons/html.svg" alt="HTML" title="HTML">
+								<div class="cardStats"><span class="cardStat" title="GitHub stars, all projects"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars">4.3k</span></span><span class="cardStat" title="Downloads, all apps"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span data-stat="downloads">75k</span></span></div>
+							</div>
+						</div>
+					</article>
+
+					<article class="card">
+						<div class="cardShot fit">
+							<img src="./static/img/projects/obsidian-gallery.webp?v=69" alt="Obsidian Gallery - Project thumbnail" loading="lazy" decoding="async">
+						</div>
+						<div class="cardBody">
+							<div class="cardTop">
+								<h3>Obsidian Gallery</h3>
+								<div class="cardLinks">
+									<a target="_blank" rel="noreferrer" href="https://github.com/InlitX/Obsidian-Dashboard-Gallery" aria-label="Obsidian Gallery on GitHub">
+										<svg viewBox="0 0 1024 1024" aria-hidden="true">
+											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
+										</svg>
+									</a>
+									<a target="_blank" rel="noreferrer" href="https://obsidian.inlitx.xyz/" aria-label="Obsidian Gallery live site">
+										<svg viewBox="0 -960 960 960" aria-hidden="true">
+											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
+										</svg>
+									</a>
+								</div>
+							</div>
+							<p>Dashboard templates for Obsidian. Drop them in a vault and get a home screen that actually looks designed.</p>
+							<div class="cardTech">
+								<img src="./static/icons/obsidian.svg" alt="Obsidian" title="Obsidian">
+								<img src="./static/icons/css.svg" alt="CSS" title="CSS">
+								<div class="cardStats"><span class="cardStat" title="GitHub stars"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars-obsidian">877</span></span></div>
 							</div>
 						</div>
 					</article>
@@ -548,7 +560,7 @@
 				<div class="sig" id="sig" role="img" aria-label="InlitX signature">
 					<canvas class="sigBase" aria-hidden="true"></canvas>
 					<canvas class="sigOver" aria-hidden="true"></canvas>
-					<img class="signature" src="./static/img/signature.png?v=65" alt="" decoding="async">
+					<img class="signature" src="./static/img/signature.webp?v=69" alt="" decoding="async">
 				</div>
 			</footer>
 		</div>
@@ -601,10 +613,11 @@
 
 	<script src="./static/js/shapes-data.js?v=65"></script>
 	<script src="./static/js/morph.js?v=65"></script>
-	<script src="./static/js/script.js?v=68"></script>
+	<script src="./static/js/script.js?v=69"></script>
 	<script src="./static/js/skills.js?v=66"></script>
 	<script src="./static/js/player.js?v=67"></script>
-	<script src="./static/js/signature.js?v=6"></script>
+	<script src="./static/js/signature.js?v=7"></script>
+	<script src="./static/js/contrib.js?v=4"></script>
 	<script type="module" src="./static/js/sky.js?v=4"></script>
 </body>
 

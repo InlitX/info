@@ -1,4 +1,4 @@
-const ASSET_VERSION = 68;
+const ASSET_VERSION = 69;
 
 function setCookie(name, value, days) {
 	let expires = "";

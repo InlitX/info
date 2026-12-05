@@ -113,6 +113,44 @@
 	margin-top: auto;
 }
 
+.cardStats {
+	display: flex;
+	gap: 0.9rem;
+	margin-left: auto;
+}
+
+.cardStat {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	font-size: 12.5px;
+	color: var(--fg-muted);
+	font-variant-numeric: tabular-nums;
+}
+
+.cardStat svg {
+	width: 0.95rem;
+	height: 0.95rem;
+	fill: var(--fg-dim);
+	transition: fill var(--fast) var(--ease);
+}
+
+.cardStat {
+	transition: color var(--fast) var(--ease);
+}
+
+.cardStat:hover {
+	color: var(--fg);
+}
+
+.cardStat[title*="stars"]:hover svg {
+	fill: #f5c542;
+}
+
+.cardStat[title*="Downloads"]:hover svg {
+	fill: var(--ok);
+}
+
 .cardTech img {
 	width: 1.5rem;
 	height: 1.5rem;
@@ -193,9 +231,76 @@
 	fill: var(--fg);
 }
 
+.activity {
+	-webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 85%, transparent);
+	mask-image: linear-gradient(to right, transparent, #000 9%, #000 85%, transparent);
+}
+
 .activity img {
+	display: block;
 	width: 100%;
 	height: auto;
+}
+
+.contrib canvas {
+	display: block;
+	opacity: 0;
+	transition: opacity var(--slow) var(--ease);
+}
+
+.contrib.ready canvas {
+	opacity: 1;
+}
+
+.contribFoot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-top: 0.75rem;
+	padding: 0 9%;
+}
+
+.contribInfo {
+	min-height: 1.2em;
+	font-size: 11.5px;
+	color: var(--fg-dim);
+	font-variant-numeric: tabular-nums;
+}
+
+.contribLegend {
+	display: inline-flex;
+	align-items: center;
+	gap: 3px;
+	flex-shrink: 0;
+	font-size: 11px;
+	color: var(--fg-dim);
+}
+
+.contribLegend i {
+	width: 10px;
+	height: 10px;
+	border-radius: 2px;
+}
+
+.contribLegend i:first-child {
+	margin-left: 4px;
+}
+
+.contribLegend i:last-child {
+	margin-right: 4px;
+}
+
+.contribLegend i:nth-child(1) { background: rgba(28, 63, 122, 0.22); }
+.contribLegend i:nth-child(2) { background: rgba(49, 81, 136, 0.85); }
+.contribLegend i:nth-child(3) { background: rgba(101, 127, 171, 0.95); }
+.contribLegend i:nth-child(4) { background: #c9d8ee; }
+.contribLegend i:nth-child(5) { background: #eef4ff; }
+
+@media (max-width: 560px) {
+	.contribFoot {
+		padding: 0 4%;
+	}
 }
 
 .tc {

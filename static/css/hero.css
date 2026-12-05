@@ -24,7 +24,7 @@
 	background-position: center;
 	clip-path: var(--morph-clip);
 	border-radius: var(--r-lg);
-	transition: transform var(--norm) var(--ease);
+	transition: transform 700ms var(--ease);
 }
 
 .logo:hover .logoShape {

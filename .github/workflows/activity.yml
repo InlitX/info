@@ -1,0 +1,54 @@
+name: activity
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Install
+        working-directory: tools
+        run: npm ci
+
+      - name: Snake
+        working-directory: tools
+        run: node gen_snake.mjs
+
+      - name: Stats
+        working-directory: tools
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node gen_stats.mjs
+
+      - name: Commit
+        run: |
+          if git diff --quiet -- static/svg/snake.svg static/data/contrib.json index.html; then
+            echo "nothing changed"
+            exit 0
+          fi
+          if ! git diff --quiet -- static/svg/snake.svg; then
+            sed -i -E "s#snake\.svg\?v=[0-9]+#snake.svg?v=$(date -u +%Y%m%d)#" index.html
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/svg/snake.svg static/data/contrib.json index.html
+          git commit -m "chore: update activity and stats"
+          git push

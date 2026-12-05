@@ -102,5 +102,14 @@ const svg = results[0].replace(/<desc>[\s\S]*?<\/desc>/g, "");
 fs.writeFileSync(path.join(outDir, "snake.svg"), svg);
 console.log(`static/svg/snake.svg  ${(svg.length / 1024).toFixed(1)} KB`);
 
+const grid = weeks.filter(Boolean).map((w) =>
+	[...w].sort((a, b) => a.weekday - b.weekday).map((d) => [d.date, d.contributionCount, LEVELS.indexOf(d.contributionLevel)]),
+);
+const total = grid.flat().reduce((s, d) => s + d[1], 0);
+const dataDir = path.join(outDir, "..", "data");
+fs.mkdirSync(dataDir, { recursive: true });
+fs.writeFileSync(path.join(dataDir, "contrib.json"), JSON.stringify({ total, weeks: grid }));
+console.log(`static/data/contrib.json  ${total} contributions`);
+
 const active = [...counts.values()].filter((c) => c > 0).length;
 console.log(`${USER}: ${weeks.filter(Boolean).length} weeks, ${days} days, ${active} active`);

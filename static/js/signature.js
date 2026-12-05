@@ -195,12 +195,20 @@
 	}
 
 	function paintCells(c0, r0, c1, r1, t) {
-		const { cw, ch, cols, rows, ox, kind, level, glyph, delay, dx, dy, vx, vy } = G;
+		const { cw, ch, cols, rows, ox, dpr, kind, level, glyph, delay, dx, dy, vx, vy } = G;
 		const gap = 0.6;
-		bctx.clearRect(ox + c0 * cw, r0 * ch, (c1 - c0 + 1) * cw, (r1 - r0 + 1) * ch);
+		const x0 = Math.floor((ox + c0 * cw) * dpr) / dpr;
+		const y0 = Math.floor(r0 * ch * dpr) / dpr;
+		const x1 = Math.ceil((ox + (c1 + 1) * cw) * dpr) / dpr;
+		const y1 = Math.ceil((r1 + 1) * ch * dpr) / dpr;
+		bctx.save();
+		bctx.beginPath();
+		bctx.rect(x0, y0, x1 - x0, y1 - y0);
+		bctx.clip();
+		bctx.clearRect(x0, y0, x1 - x0, y1 - y0);
 		let pending = false;
-		for (let r = r0; r <= r1; r++) {
-			for (let c = c0; c <= c1; c++) {
+		for (let r = Math.max(0, r0 - 1); r <= Math.min(rows - 1, r1 + 1); r++) {
+			for (let c = Math.max(0, c0 - 1); c <= Math.min(cols - 1, c1 + 1); c++) {
 				const i = r * cols + c;
 				const sc = Math.round(c - dx[i]);
 				const sr = Math.round(r - dy[i]);
@@ -232,6 +240,7 @@
 			}
 		}
 		bctx.globalAlpha = 1;
+		bctx.restore();
 		return pending;
 	}
 
@@ -330,6 +339,7 @@
 				writing ? t : 1e9,
 			);
 			box = next;
+			if (!box && !writing) paintAll(1e9);
 		}
 		if (now - lastStars >= 1000 / STAR_FPS) {
 			lastStars = now;
