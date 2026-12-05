@@ -132,7 +132,7 @@ const PLAYLIST = [
 
 		audio.src = t.src;
 		el.title.textContent = t.title;
-		el.title.title = t.title + " — " + t.artist;
+		el.title.title = t.title + " · " + t.artist;
 		el.artist.textContent = t.artist;
 		root.style.setProperty("--pl-accent", t.accent);
 		el.cover.style.backgroundImage = "url(" + t.cover + ")";
