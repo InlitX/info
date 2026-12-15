@@ -514,7 +514,7 @@
 
 		/* turn one event into a row; null when it is noise */
 		const plan = (e) => {
-			const repo = e.repo.name, name = repo.split("/")[1], p = e.payload || {};
+			const repo = e.repo.name, name = OWN.test(repo) ? repo.split("/")[1] : repo, p = e.payload || {};
 			const gh = "https://github.com/" + repo;
 			switch (e.type) {
 				case "PushEvent":
@@ -542,7 +542,7 @@
 					return { key: "pr:" + repo + n + p.action, at: e.created_at, repo: name, url: gh + "/pull/" + n, need: pr.title ? null : API + "/repos/" + repo + "/pulls/" + n,
 						fill: (full) => {
 							const x = full || pr;
-							const merged = !!(x.merged || x.merged_at);
+							const merged = p.action === "merged" || !!(x.merged || x.merged_at);
 							const state = p.action === "opened" || p.action === "reopened" ? "opened" : merged ? "merged" : "closed";
 							const ic = state === "merged" ? icon("merge", "merged") : icon("pr", state === "opened" ? "open" : "closed");
 							return ic + "<span>" + t(state) + " " + t("pr") + " <b>#" + n + "</b> " + esc(short(x.title, 42)) + "</span>";
@@ -569,7 +569,6 @@
 			const seen = new Set();
 			const kinds = {};
 			for (const e of events) {
-				if (!OWN.test(e.repo.name)) continue;
 				const r = plan(e);
 				if (!r || seen.has(r.key)) continue;
 				const kind = r.key.split(":")[0];
