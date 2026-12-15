@@ -69,6 +69,7 @@
 	let lastStars = 0;
 	let writing = false;
 	let pointer = null;
+	let travel = 0;
 	let box = null;
 
 	const hash = (i) => {
@@ -128,18 +129,76 @@
 		const alpha = sctx.getImageData(0, 0, off.width, off.height).data;
 		const n = cols * rows;
 		const cov = new Float32Array(n);
+		const top = new Float32Array(n);
 		for (let r = 0; r < rows; r++) {
 			for (let c = 0; c < cols; c++) {
-				let sum = 0;
+				let sum = 0, hi = 0;
 				for (let y = 0; y < SAMPLE; y++) {
 					const row = (r * SAMPLE + y) * off.width;
-					for (let x = 0; x < SAMPLE; x++) sum += alpha[(row + c * SAMPLE + x) * 4 + 3];
+					for (let x = 0; x < SAMPLE; x++) {
+						const a = alpha[(row + c * SAMPLE + x) * 4 + 3];
+						sum += a;
+						if (a > hi) hi = a;
+					}
 				}
 				cov[r * cols + c] = sum / (SAMPLE * SAMPLE * 255);
+				top[r * cols + c] = hi / 255;
 			}
 		}
+		const raw = cov.slice();
 		const soft = blur(cov, cols, rows, 1);
 		for (let i = 0; i < n; i++) cov[i] = Math.max(cov[i], clamp(soft[i] * 1.6 - 0.05, 0, 1));
+
+		/* thin brush tails come out as a faint single row of cells, like a crossed out line.
+		   lift faint ink cells to the brightness of the stroke next to them, without adding new cells */
+		const peakNear = new Float32Array(n);
+		for (let r = 0; r < rows; r++) {
+			for (let c = 0; c < cols; c++) {
+				let m = 0;
+				for (let y = -1; y <= 1; y++) {
+					const rr = r + y;
+					if (rr < 0 || rr >= rows) continue;
+					for (let x = -1; x <= 1; x++) {
+						const cc = c + x;
+						if (cc >= 0 && cc < cols) m = Math.max(m, raw[rr * cols + cc]);
+					}
+				}
+				peakNear[r * cols + c] = m;
+			}
+		}
+		for (let i = 0; i < n; i++) {
+			if (raw[i] >= 0.12 && peakNear[i] > 0.3) cov[i] = Math.max(cov[i], Math.min(raw[i] * 2.2, peakNear[i] * 0.8));
+			/* hairlines thinner than a cell land between two rows and each row gets half the ink,
+			   so they showed as a dim underline. paint them like a brush tail instead:
+			   bright where they leave the stroke, fading and ending a little early */
+			if (raw[i] < 0.35 && top[i] > 0.2) {
+				const c = i % cols, r = (i - c) / cols;
+				const up = r > 0 ? raw[i - cols] : 0, dn = r < rows - 1 ? raw[i + cols] : 0;
+				const lf = c > 0 ? raw[i - 1] : 0, rt = c < cols - 1 ? raw[i + 1] : 0;
+				const ridge = (raw[i] >= up && raw[i] >= dn) || (raw[i] >= lf && raw[i] >= rt);
+				let d = 99;
+				for (let k = 1; k <= 8 && d === 99; k++) {
+					for (const [dc, dr] of [[k, 0], [-k, 0], [0, k], [0, -k], [k, k], [-k, k], [k, -k], [-k, -k]]) {
+						const cc = c + dc, rr = r + dr;
+						if (cc >= 0 && cc < cols && rr >= 0 && rr < rows && raw[rr * cols + cc] >= 0.35) { d = k; break; }
+					}
+				}
+				if ((ridge || d <= 2) && d <= 6) cov[i] = Math.max(cov[i], 0.8 - d * 0.085);
+				else if (d > 6 && raw[i] < 0.2) cov[i] = Math.min(cov[i], 0.12);
+			}
+		}
+
+		/* close small dim gaps inside a stroke: faint ink with painted cells on both sides */
+		for (let r = 0; r < rows; r++) {
+			for (let c = 1; c < cols - 1; c++) {
+				const i = r * cols + c;
+				if (cov[i] >= 0.5 || top[i] < 0.1) continue;
+				let L = false, R = false;
+				for (let k = 1; k <= 2 && !L; k++) if (c - k >= 0 && cov[i - k] >= 0.5) L = true;
+				for (let k = 1; k <= 2 && !R; k++) if (c + k < cols && cov[i + k] >= 0.5) R = true;
+				if (L && R) cov[i] = Math.max(cov[i], 0.55);
+			}
+		}
 
 		const glow = blur(blur(cov, cols, rows, 5), cols, rows, 4);
 		let peak = 0;
@@ -392,6 +451,11 @@
 				const mx = clamp((p.x - pointer.x) / G.cw, -6, 6);
 				const my = clamp((p.y - pointer.y) / G.ch, -6, 6);
 				if (mx || my) push(p.x, p.y, STIR_R, () => [mx * 0.3, my * 0.3]);
+				travel += Math.hypot(p.x - pointer.x, p.y - pointer.y);
+				if (travel > 16 && window.sfx) {
+					travel = 0;
+					window.sfx.key(0.6 + Math.random() * 0.5);
+				}
 				wake();
 			}
 			pointer = p;
@@ -407,6 +471,7 @@
 				const u = 1 / Math.max(d, 1);
 				return [ddx * u * 2.6, ddy * u * 1.8];
 			});
+			if (window.sfx) { window.sfx.unlock(); window.sfx.enter(); }
 			wake();
 		});
 

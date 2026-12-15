@@ -5,216 +5,66 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>InlitX · Home</title>
-	<link rel="icon" href="./static/img/avatar.png">
-	<meta name="description" content="InlitX. Programming, development and hacking. Flutter apps, open source tools and Obsidian dashboards.">
+	<link rel="icon" type="image/png" sizes="64x64" href="./static/img/favicon-64.png">
+	<link rel="apple-touch-icon" href="./static/img/apple-touch-icon.png">
+	<meta name="description" content="InlitX. Passionate student building open source apps that are private, offline and free of ads.">
 	<meta name="keywords" content="InlitX, inlitx, portfolio, Flutter, Dart, Kotlin, open source, Obsidian, streak, GymMane, Inlitx Apps">
-	<meta name="theme-color" content="#0a0a0a">
-	<meta property="og:title" content="InlitX · Home">
-	<meta property="og:description" content="Programming, development and hacking. I turn loose ideas into things I use every day.">
+	<meta name="theme-color" content="#0b0b0c">
 	<meta property="og:type" content="website">
-	<meta property="og:url" content="https://InlitX.xyz">
-	<script>
-		(function () {
-			var root = document.documentElement;
-			root.classList.add("js");
-		})();
-	</script>
-	<link rel="preload" href="./static/fonts/JetBrainsMono-400.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="preload" href="./static/fonts/GasoekOne-latin.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="./static/css/base.css?v=70">
-	<link rel="stylesheet" href="./static/css/nav.css?v=67">
-	<link rel="stylesheet" href="./static/css/hero.css?v=70">
-	<link rel="stylesheet" href="./static/css/sections.css?v=73">
-	<link rel="stylesheet" href="./static/css/player.css?v=65">
-	<link rel="stylesheet" href="./static/css/skills.css?v=65">
-	<link rel="stylesheet" href="./static/css/timeline.css?v=68">
-	<link rel="stylesheet" href="./static/css/loader.css?v=65">
-	<link rel="stylesheet" href="./static/css/sky.css?v=4">
+	<meta property="og:site_name" content="InlitX">
+	<meta property="og:url" content="https://info.inlitx.xyz/">
+	<meta property="og:title" content="InlitX · Home">
+	<meta property="og:description" content="Passionate student building open source apps that are private, offline and free of ads.">
+	<meta property="og:image:type" content="image/png">
+	<meta property="og:image" content="https://info.inlitx.xyz/static/img/og.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="InlitX, written in ascii">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="InlitX · Home">
+	<meta name="twitter:description" content="Passionate student building open source apps that are private, offline and free of ads.">
+	<meta name="twitter:image" content="https://info.inlitx.xyz/static/img/og.png">
+	<meta name="twitter:image:alt" content="InlitX, written in ascii">
+	<link rel="canonical" href="https://info.inlitx.xyz/">
+	<link rel="preconnect" href="https://api.github.com" crossorigin>
+	<script>document.documentElement.classList.add("js");</script>
+	<link rel="preload" href="./static/fonts/Nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="./static/css/calm.css?v=19">
 </head>
 
 <body>
+	<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+		<symbol id="i-star" viewBox="0 -960 960 960"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></symbol>
+		<symbol id="i-github" viewBox="0 0 1024 1024"><path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"/></symbol>
+		<symbol id="i-home" viewBox="0 -960 960 960"><path d="M200-160v-400q0-19 8.5-36t23.5-28l200-150q21-16 48-16t48 16l200 150q15 11 23.5 28t8.5 36v400q0 17-11.5 28.5T720-120H580q-17 0-28.5-11.5T540-160v-180q0-17-11.5-28.5T500-380h-40q-17 0-28.5 11.5T420-340v180q0 17-11.5 28.5T380-120H240q-17 0-28.5-11.5T200-160Z"/></symbol>
+		<symbol id="i-mail" viewBox="0 -960 960 960"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280 320-200v-80L480-520 160-720v80l320 200Z"/></symbol>
+		<symbol id="i-kofi" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.420 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
+		<symbol id="i-xmr" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12c0 1.324.215 2.598.611 3.789h3.585V6.503L12 14.309l7.804-7.806v9.286h3.585A11.956 11.956 0 0 0 24 12c0-6.627-5.373-12-12-12m-1.629 15.937L6.735 12.3v5.472H1.807A12 12 0 0 0 12 24a12 12 0 0 0 10.193-6.23h-4.928V12.3l-3.636 3.637-1.63 1.63z"/></symbol>
+		<symbol id="i-links" viewBox="0 -960 960 960"><path d="M280-280q-83 0-141.5-58.5T80-480q0-83 58.5-141.5T280-680h120q17 0 28.5 11.5T440-640q0 17-11.5 28.5T400-600H280q-50 0-85 35t-35 85q0 50 35 85t85 35h120q17 0 28.5 11.5T440-320q0 17-11.5 28.5T400-280H280Zm80-160q-17 0-28.5-11.5T320-480q0-17 11.5-28.5T360-520h240q17 0 28.5 11.5T640-480q0 17-11.5 28.5T600-440H360Zm200 160q-17 0-28.5-11.5T520-320q0-17 11.5-28.5T560-360h120q50 0 85-35t35-85q0-50-35-85t-85-35H560q-17 0-28.5-11.5T520-640q0-17 11.5-28.5T560-680h120q83 0 141.5 58.5T880-480q0 83-58.5 141.5T680-280H560Z"/></symbol>
+		<symbol id="i-dl" viewBox="0 -960 960 960"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></symbol>
+	</svg>
 
-	<div id="loader"></div>
+	<canvas class="snow" id="snow" aria-hidden="true"></canvas>
 
-	<div class="sky" aria-hidden="true">
-		<div class="skyFrame">
-			<canvas></canvas>
-			<div class="skyStill"></div>
-		</div>
-	</div>
+	<main class="page">
 
-	<nav class="nav" id="nav">
-		<div class="navInner">
-			<a class="brand" href="#top">
-				<span class="tilde">~/</span>
-				<span class="scramble" data-text="inlitx">inlitx</span>
-			</a>
-
-			<div class="navLinks">
-				<a href="#projects">projects</a>
-				<a href="#stack">stack</a>
-				<a href="#journey">journey</a>
-			</div>
-
-			<div class="navActions">
-				<button type="button" class="iconBtn menuBtn" id="menuBtn" aria-label="Menu" aria-expanded="false">
-					<span class="menuBar"></span>
-					<span class="menuBar"></span>
-					<span class="menuBar"></span>
-				</button>
-			</div>
-		</div>
-
-		<div class="mobileMenu">
-			<a href="#projects">projects</a>
-			<a href="#stack">stack</a>
-			<a href="#journey">journey</a>
-		</div>
-	</nav>
-
-	<main class="wrap" id="top">
-
-		<div class="pane paneTop">
-			<section class="hero">
-				<div class="heroTop">
-					<div class="logo">
-						<span class="logoShape" style="background-image: url(./static/img/avatar.png);"></span>
+		<div class="intro">
+			<header class="head fade" style="--i:1" id="head">
+				<div class="faceWrap" id="face">
+					<div class="face">
+						<img src="./static/img/avatar.webp" alt="InlitX avatar" width="52" height="52" decoding="async">
 					</div>
-
-					<div class="heroIdent">
-						<div class="heroName">
-							<h1>InlitX</h1>
-						</div>
-						<p class="heroRole">Programming · Development · Hacking</p>
-					</div>
+					<img class="hat" id="hat" src="./static/img/santa-hat.webp" alt="" width="35" height="35" hidden>
 				</div>
-
-				<div class="metaGrid">
-					<div class="metaItem">
-						<span class="metaIcon">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M480-120 200-272v-240L40-600l440-240 440 240v320h-80v-276l-80 44v240L480-120Zm0-332 274-148-274-148-274 148 274 148Zm0 241 200-108v-151L480-360 280-470v151l200 108Z" />
-							</svg>
-						</span>
-						<span>Coding student</span>
-					</div>
-
-					<div class="metaItem">
-						<span class="metaIcon">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Z" />
-							</svg>
-						</span>
-						<span>Your House</span>
-					</div>
-
-					<div class="metaItem">
-						<span class="metaIcon">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280 320-200v-80L480-520 160-720v80l320 200Z" />
-							</svg>
-						</span>
-						<a href="mailto:inlitx@proton.me">inlitx@proton.me</a>
-					</div>
-
-					<div class="metaItem">
-						<span class="metaIcon">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="m612-292 56-56-148-148v-184h-80v216l172 172ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-400Zm0 320q133 0 226.5-93.5T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 133 93.5 226.5T480-160Z" />
-							</svg>
-						</span>
-						<span id="clock">--:--</span>
-					</div>
-
-					<div class="metaItem">
-						<span class="metaIcon">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-							</svg>
-						</span>
-						<a target="_blank" rel="noopener" href="https://InlitX.xyz">InlitX.xyz</a>
-					</div>
-
-					<div class="metaItem">
-						<span class="metaIcon">
-							<svg viewBox="0 0 1024 1024" aria-hidden="true">
-								<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-							</svg>
-						</span>
-						<a target="_blank" rel="noopener" href="https://github.com/InlitX">InlitX</a>
-					</div>
+				<div class="name">
+					<h1>InlitX</h1>
+					<p data-i18n="role">curious student · builds apps</p>
 				</div>
-
-				<p class="heroProse">
-					I turn <strong>loose ideas</strong> into things I actually use every day, mostly Android apps built with
-					<a class="tag" style="--t-fg: #4bb8f0; --t-rot: -9deg;" target="_blank" rel="noopener" href="https://flutter.dev"><span class="tagGlyph" aria-hidden="true"><img src="./static/icons/flutter.svg" alt="" loading="lazy"></span><span class="tagWord">Flutter</span></a>,
-					<a class="tag" style="--t-fg: #35bdb3; --t-rot: 7deg;" target="_blank" rel="noopener" href="https://dart.dev"><span class="tagGlyph" aria-hidden="true"><img src="./static/icons/dart.svg" alt="" loading="lazy"></span><span class="tagWord">Dart</span></a>
-					and
-					<a class="tag" style="--t-fg: #a97bff; --t-rot: -6deg;" target="_blank" rel="noopener" href="https://kotlinlang.org"><span class="tagGlyph" aria-hidden="true"><img src="./static/icons/kotlin.svg" alt="" loading="lazy"></span><span class="tagWord">Kotlin</span></a>.
-					Everything I ship is <strong>open source</strong>, offline first and free of ads, because that is the
-					software I wanted to use and could not find.
-				</p>
-
-				<p class="heroProse">
-					But not every good idea comes from me. If you have one underway or half started, for your company,
-					your organization or just for yourself, <a href="mailto:inlitx@proton.me"><strong>drop me an email</strong></a>
-					and tell me what you are working on.
-				</p>
-
-				<div class="heroActions">
-					<img class="ctaNudge" src="./static/img/check-projects.webp?v=69" alt="" aria-hidden="true">
-
-					<a class="btn btnProjects" href="#projects">
-						<svg viewBox="0 -960 960 960" aria-hidden="true">
-							<path d="M200-520q-33 0-56.5-23.5T120-600v-160q0-33 23.5-56.5T200-840h160q33 0 56.5 23.5T440-760v160q0 33-23.5 56.5T360-520H200Zm0 400q-33 0-56.5-23.5T120-200v-160q0-33 23.5-56.5T200-440h160q33 0 56.5 23.5T440-360v160q0 33-23.5 56.5T360-120H200Zm400-400q-33 0-56.5-23.5T520-600v-160q0-33 23.5-56.5T600-840h160q33 0 56.5 23.5T840-760v160q0 33-23.5 56.5T760-520H600Zm0 400q-33 0-56.5-23.5T520-200v-160q0-33 23.5-56.5T600-440h160q33 0 56.5 23.5T840-360v160q0 33-23.5 56.5T760-120H600Z" />
-						</svg>
-						Projects
-					</a>
-
-					<div class="heroSocials">
-						<a class="btn ghost" href="mailto:inlitx@proton.me">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280 320-200v-80L480-520 160-720v80l320 200Z" />
-							</svg>
-							Contact
-						</a>
-
-						<span class="vSep"></span>
-
-						<a class="iconBtn" target="_blank" rel="noopener" href="https://github.com/InlitX" aria-label="GitHub">
-							<svg viewBox="0 0 1024 1024" aria-hidden="true">
-								<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-							</svg>
-							<span class="tip">GitHub</span>
-						</a>
-
-						<a class="iconBtn" target="_blank" rel="noopener" href="https://ko-fi.com/inlitx" aria-label="Ko-fi">
-							<svg viewBox="0 0 24 24" aria-hidden="true">
-								<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
-							</svg>
-							<span class="tip">Ko-fi</span>
-						</a>
-
-						<a class="iconBtn" href="mailto:inlitx@proton.me" aria-label="Mail">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280 320-200v-80L480-520 160-720v80l320 200Z" />
-							</svg>
-							<span class="tip">Mail</span>
-						</a>
-
-						<button type="button" class="iconBtn" id="xmrCopy" aria-label="Copy Monero address"
-							data-address="44SECMEf3rfV228kpy3Gs48wLmLXnq231gAMG7ULYoCWBWLYLHdwYV7YFkhMk31DR5P7SRAyRPyhkYaehtgEoajASz7qubq">
-							<svg viewBox="0 0 24 24" aria-hidden="true">
-								<path d="M12 0C5.373 0 0 5.373 0 12c0 1.324.215 2.598.611 3.789h3.585V6.503L12 14.309l7.804-7.806v9.286h3.585A11.956 11.956 0 0 0 24 12c0-6.627-5.373-12-12-12m-1.629 15.937L6.735 12.3v5.472H1.807A12 12 0 0 0 12 24a12 12 0 0 0 10.193-6.23h-4.928V12.3l-3.636 3.637-1.63 1.63z"></path>
-							</svg>
-							<span class="tip">Monero</span>
-						</button>
-
-						<div class="vinylStack" id="vinylStack">
-							<button type="button" class="vinyl" id="vinyl" aria-label="Play music" aria-pressed="false">
-								<svg class="vinylDisk" width="300" height="256" viewBox="0 0 300 256" fill="none" xmlns="http://www.w3.org/2000/svg"
+				<div class="vinylStack" id="vinylStack">
+					<button type="button" class="vinyl" id="vinyl" aria-label="Play music" aria-pressed="false">
+						<svg class="vinylDisk" width="300" height="256" viewBox="0 0 300 256" fill="none" xmlns="http://www.w3.org/2000/svg"
 									aria-hidden="true">
-									<g class="vinylPlate">
+									<g class="vinylPlate" data-snow="round">
 										<g filter="url(#vinylBlur)">
 											<path fill-rule="evenodd" clip-rule="evenodd"
 												d="M129.27 20.18c-60.018 0-108.73 48.712-108.73 108.73.003 60.019 48.712 108.73 108.73 108.73S238 188.929 238 128.91c0-60.018-48.711-108.73-108.73-108.73m0 105.68a3.048 3.048 0 1 1 .005 6.097 3.048 3.048 0 0 1-.005-6.097"
@@ -298,327 +148,116 @@
 										</filter>
 									</defs>
 								</svg>
-							</button>
-
-							<button type="button" class="vinylList" id="vinylListBtn" aria-label="Track list" aria-expanded="false"
-								aria-controls="miniList">
-								<svg viewBox="0 -960 960 960" aria-hidden="true">
-									<path d="M120-320v-80h280v80H120Zm0-160v-80h440v80H120Zm0-160v-80h440v80H120Zm520 480v-320l240 160-240 160Z" />
-								</svg>
-							</button>
-
-							<div class="miniList" id="miniList"></div>
-						</div>
-					</div>
+					</button>
+					<button type="button" class="vinylList" id="vinylListBtn" aria-label="Track list" aria-expanded="false" aria-controls="miniList">
+						<svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M120-320v-80h280v80H120Zm0-160v-80h440v80H120Zm0-160v-80h440v80H120Zm520 480v-320l240 160-240 160Z"/></svg>
+					</button>
+					<div class="miniList" id="miniList"></div>
 				</div>
-			</section>
-
-			<section class="section reveal" id="activity">
-				<div class="sectionHead">
-					<h2>activity</h2>
-					<a target="_blank" rel="noopener" href="https://github.com/InlitX">github &rarr;</a>
+				<div class="hello" aria-hidden="true">
+					<svg class="arrow" viewBox="0 0 120 60"><path d="M112 14 C 92 2, 66 8, 58 26 C 52 40, 70 46, 72 34 C 74 22, 50 22, 34 34 C 24 42, 16 46, 8 44"/><path d="M18 38 L 7 44 L 17 51"/></svg>
+					<img src="./static/img/signature.webp?v=69" alt="">
 				</div>
-				<div class="activity">
-					<div class="contrib" id="contrib" role="img" aria-label="GitHub contribution graph" data-src="./static/data/contrib.json">
-						<canvas aria-hidden="true"></canvas>
-					</div>
-				</div>
-				<div class="contribFoot">
-					<p class="contribInfo" id="contribInfo" aria-live="polite"></p>
-					<span class="contribLegend" aria-hidden="true">less<i></i><i></i><i></i><i></i><i></i>more</span>
-				</div>
-			</section>
-		</div>
+			</header>
 
-		<div class="pane">
-			<section class="section reveal" id="projects">
-				<div class="sectionHead">
-					<h2>featured projects</h2>
-				</div>
-				<div class="cardGrid stagger">
-
-					<article class="card">
-						<div class="cardShot">
-							<img src="./static/img/projects/gymmane.webp?v=69" alt="GymMane project thumbnail" loading="lazy" decoding="async">
-						</div>
-						<div class="cardBody">
-							<div class="cardTop">
-								<h3>GymMane</h3>
-								<div class="cardLinks">
-									<a target="_blank" rel="noreferrer" href="https://github.com/InlitX/GymMane" aria-label="GymMane on GitHub">
-										<svg viewBox="0 0 1024 1024" aria-hidden="true">
-											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-										</svg>
-									</a>
-									<a target="_blank" rel="noreferrer" href="https://inlitx.github.io/GymMane/" aria-label="GymMane live site">
-										<svg viewBox="0 -960 960 960" aria-hidden="true">
-											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-										</svg>
-									</a>
-								</div>
-							</div>
-							<p>Offline gym tracker for Android. Log sets between exercises without waiting for a spinner or a login screen.</p>
-							<div class="cardTech">
-								<img src="./static/icons/flutter.svg" alt="Flutter" title="Flutter">
-								<img src="./static/icons/androidstudio.svg" alt="Android Studio" title="Android Studio">
-								<div class="cardStats"><span class="cardStat" title="GitHub stars"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars-gymmane">2.5k</span></span><span class="cardStat" title="Downloads"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span data-stat="downloads-gymmane">48k</span></span></div>
-							</div>
-						</div>
-					</article>
-
-					<article class="card">
-						<div class="cardShot">
-							<img src="./static/img/projects/streak.webp?v=69" alt="streak project thumbnail" loading="lazy" decoding="async">
-						</div>
-						<div class="cardBody">
-							<div class="cardTop">
-								<h3>streak</h3>
-								<div class="cardLinks">
-									<a target="_blank" rel="noreferrer" href="https://github.com/InlitX/streak" aria-label="streak on GitHub">
-										<svg viewBox="0 0 1024 1024" aria-hidden="true">
-											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-										</svg>
-									</a>
-									<a target="_blank" rel="noreferrer" href="https://inlitx.github.io/streak/" aria-label="streak live site">
-										<svg viewBox="0 -960 960 960" aria-hidden="true">
-											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-										</svg>
-									</a>
-								</div>
-							</div>
-							<p>Habit tracker with no account, no ads and no sync. Your streaks stay on your phone, where they belong.</p>
-							<div class="cardTech">
-								<img src="./static/icons/flutter.svg" alt="Flutter" title="Flutter">
-								<img src="./static/icons/dart.svg" alt="Dart" title="Dart">
-								<div class="cardStats"><span class="cardStat" title="GitHub stars"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars-streak">1.3k</span></span><span class="cardStat" title="Downloads"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span data-stat="downloads-streak">40k</span></span></div>
-							</div>
-						</div>
-					</article>
-
-					<article class="card">
-						<div class="cardShot">
-							<img src="./static/img/projects/inlitx-apps.webp?v=69" alt="Inlitx Apps project thumbnail" loading="lazy" decoding="async">
-						</div>
-						<div class="cardBody">
-							<div class="cardTop">
-								<h3>Inlitx Apps</h3>
-								<div class="cardLinks">
-									<a target="_blank" rel="noreferrer" href="https://github.com/InlitxApps" aria-label="Inlitx Apps on GitHub">
-										<svg viewBox="0 0 1024 1024" aria-hidden="true">
-											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-										</svg>
-									</a>
-									<a target="_blank" rel="noreferrer" href="https://inlitxapps.github.io/" aria-label="Inlitx Apps live site">
-										<svg viewBox="0 -960 960 960" aria-hidden="true">
-											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-										</svg>
-									</a>
-								</div>
-							</div>
-							<p>Home for all my apps. Free and open source, no account, no ads and no paid tier waiting further in.</p>
-							<div class="cardTech">
-								<img src="./static/icons/flutter.svg" alt="Flutter" title="Flutter">
-								<img src="./static/icons/html.svg" alt="HTML" title="HTML">
-								<div class="cardStats"><span class="cardStat" title="GitHub stars, all projects"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars">4.8k</span></span><span class="cardStat" title="Downloads, all apps"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span data-stat="downloads">88k</span></span></div>
-							</div>
-						</div>
-					</article>
-
-					<article class="card">
-						<div class="cardShot fit">
-							<img src="./static/img/projects/obsidian-gallery.webp?v=69" alt="Obsidian Gallery project thumbnail" loading="lazy" decoding="async">
-						</div>
-						<div class="cardBody">
-							<div class="cardTop">
-								<h3>Obsidian Gallery</h3>
-								<div class="cardLinks">
-									<a target="_blank" rel="noreferrer" href="https://github.com/InlitX/Obsidian-Dashboard-Gallery" aria-label="Obsidian Gallery on GitHub">
-										<svg viewBox="0 0 1024 1024" aria-hidden="true">
-											<path d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9 23.5 23.2 38.1 55.4 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"></path>
-										</svg>
-									</a>
-									<a target="_blank" rel="noreferrer" href="https://obsidian.inlitx.xyz/" aria-label="Obsidian Gallery live site">
-										<svg viewBox="0 -960 960 960" aria-hidden="true">
-											<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-										</svg>
-									</a>
-								</div>
-							</div>
-							<p>Dashboard templates for Obsidian. Drop them in a vault and get a home screen that actually looks designed.</p>
-							<div class="cardTech">
-								<img src="./static/icons/obsidian.svg" alt="Obsidian" title="Obsidian">
-								<img src="./static/icons/css.svg" alt="CSS" title="CSS">
-								<div class="cardStats"><span class="cardStat" title="GitHub stars"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z"/></svg><span data-stat="stars-obsidian">895</span></span></div>
-							</div>
-						</div>
-					</article>
-
-				</div>
-			</section>
-		</div>
-
-		<div class="pane">
-			<section class="section reveal" id="sites">
-				<div class="sectionHead">
-					<h2>around the web</h2>
-				</div>
-
-				<div class="stagger">
-					<a class="linkRow" target="_blank" rel="noopener" href="https://InlitX.xyz">
-						<span class="linkRowIcon">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
-							</svg>
-						</span>
-						<span class="linkRowText">
-							<b>InlitX.xyz</b>
-							<span>this site, the front door</span>
-						</span>
-						<svg class="linkRowArrow" viewBox="0 -960 960 960" aria-hidden="true">
-							<path d="M226-234 170-290l466-466H367v-79h404v404h-79v-269L226-234Z" />
-						</svg>
-					</a>
-
-					<a class="linkRow" target="_blank" rel="noopener" href="https://links.inlitx.xyz">
-						<span class="linkRowIcon">
-							<svg viewBox="0 -960 960 960" aria-hidden="true">
-								<path d="M280-280q-83 0-141.5-58.5T80-480q0-83 58.5-141.5T280-680h120q17 0 28.5 11.5T440-640q0 17-11.5 28.5T400-600H280q-50 0-85 35t-35 85q0 50 35 85t85 35h120q17 0 28.5 11.5T440-320q0 17-11.5 28.5T400-280H280Zm80-160q-17 0-28.5-11.5T320-480q0-17 11.5-28.5T360-520h240q17 0 28.5 11.5T640-480q0 17-11.5 28.5T600-440H360Zm200 160q-17 0-28.5-11.5T520-320q0-17 11.5-28.5T560-360h120q50 0 85-35t35-85q0-50-35-85t-85-35H560q-17 0-28.5-11.5T520-640q0-17 11.5-28.5T560-680h120q83 0 141.5 58.5T880-480q0 83-58.5 141.5T680-280H560Z" />
-							</svg>
-						</span>
-						<span class="linkRowText">
-							<b>links.inlitx.xyz</b>
-							<span>every profile in one place</span>
-						</span>
-						<svg class="linkRowArrow" viewBox="0 -960 960 960" aria-hidden="true">
-							<path d="M226-234 170-290l466-466H367v-79h404v404h-79v-269L226-234Z" />
-						</svg>
-					</a>
-				</div>
-			</section>
-
-			<section class="section reveal" id="stack">
-				<div class="sectionHead">
-					<h2>stack</h2>
-				</div>
-				<div class="logoloop" id="skillLoop">
-					<div class="logoloop__track" id="skillTrack"></div>
-				</div>
-			</section>
-		</div>
-
-		<div class="pane paneEnd">
-			<section class="section reveal" id="journey">
-				<div class="sectionHead">
-					<h2>journey</h2>
-				</div>
-				<ul id="line" class="stagger">
-					<li>
-						<span class="focus"></span>
-						<div class="tlHead">Inlitx Apps</div>
-						<div class="tlDesc">home for my open source apps</div>
-						<time class="tlDate">2026.09.01</time>
-					</li>
-					<li>
-						<span class="focus"></span>
-						<div class="tlHead">GymMane</div>
-						<div class="tlDesc">offline gym tracker</div>
-						<time class="tlDate">2026.08.05</time>
-					</li>
-					<li>
-						<span class="focus"></span>
-						<div class="tlHead">streak</div>
-						<div class="tlDesc">habit tracker in Flutter</div>
-						<time class="tlDate">2026.06.08</time>
-					</li>
-					<li>
-						<span class="focus"></span>
-						<div class="tlHead">Skipix</div>
-						<div class="tlDesc">Netflix extension</div>
-						<time class="tlDate">2026.04.13</time>
-					</li>
-					<li>
-						<span class="focus"></span>
-						<div class="tlHead">Obsidian Gallery</div>
-						<div class="tlDesc">dashboard templates</div>
-						<time class="tlDate">2026.02.05</time>
-					</li>
-					<li>
-						<span class="focus"></span>
-						<div class="tlHead">LinksInlitX</div>
-						<div class="tlDesc">links page</div>
-						<time class="tlDate">2025.12.28</time>
-					</li>
-					<li>
-						<span class="focus"></span>
-						<div class="tlHead">First day on GitHub</div>
-						<time class="tlDate">2025.01.01</time>
-					</li>
-				</ul>
-			</section>
-
-			<footer>
-				<div class="sig" id="sig" role="img" aria-label="InlitX signature">
-					<canvas class="sigBase" aria-hidden="true"></canvas>
-					<canvas class="sigOver" aria-hidden="true"></canvas>
-					<img class="signature" src="./static/img/signature.webp?v=69" alt="" decoding="async">
-				</div>
-			</footer>
-		</div>
-
-		<div class="playerHost" hidden>
-			<div class="player" id="player">
-				<div class="playerTop">
-					<div class="playerCover"><span></span></div>
-					<div class="playerMeta">
-						<div class="playerTitle">&middot;</div>
-						<div class="playerArtist">&middot;</div>
-					</div>
-				</div>
-
-				<div class="playerSeek">
-					<div class="track">
-						<div class="fill"></div>
-						<div class="rest"></div>
-						<div class="knob"></div>
-					</div>
-				</div>
-				<div class="playerTime">
-					<span class="t-now">0:00</span>
-					<span class="t-dur">--:--</span>
-				</div>
-
-				<div class="playerControls">
-					<button type="button" class="prev" aria-label="Previous"></button>
-					<button type="button" class="play" aria-label="Play"></button>
-					<button type="button" class="next" aria-label="Next"></button>
-				</div>
-
-				<div class="playerVol">
-					<button type="button" class="mute" aria-label="Mute"></button>
-					<input type="range" min="0" max="1" step="0.01" value="0.6" aria-label="Volume">
-					<button type="button" class="listToggle" aria-label="Track list" aria-expanded="false"></button>
-				</div>
-
-				<div class="playerList"></div>
+			<div class="bio">
+				<p class="fade" style="--i:2" data-i18n="bio1">
+					Hi, I'm <b>InlitX</b>. I'm a passionate person, even if I don't always know where that passion is going. I'll be honest, I lose more free time than I'd like, but when an idea really gets to me, I commit to it and keep caring for it long after the first excitement is gone.
+				</p>
+				<p class="fade" style="--i:3" data-i18n="bio2">
+					That is how most of my projects were born: small answers to things I wished existed, <b>private, offline and free of ads</b>. Some of them grew far more than I ever expected, and I still look after every one of them.
+				</p>
+				<p class="fade" style="--i:4" data-i18n="bio3">
+					If you use something I made, thank you, that is the best part of all this. And if you ever need <b>something built for you or your team</b>, or a hand with your own open source project, <a href="mailto:inlitx@proton.me">just write to me</a>.
+				</p>
 			</div>
+
+			<div class="socials fade" style="--i:5">
+				<a class="social" target="_blank" rel="noopener" href="https://inlitx.xyz" aria-label="My personal website"><svg class="i"><use href="#i-home"/></svg><span class="lab"><span data-i18n="personal">personal</span></span></a>
+				<a class="social" target="_blank" rel="noopener" href="https://github.com/InlitX" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg><span class="lab"><span>InlitX</span></span></a>
+				<a class="social" href="mailto:inlitx@proton.me" aria-label="Email"><svg class="i"><use href="#i-mail"/></svg><span class="lab"><span>inlitx@proton.me</span></span></a>
+				<a class="social" target="_blank" rel="noopener" href="https://ko-fi.com/inlitx" aria-label="Ko-fi"><svg class="i"><use href="#i-kofi"/></svg><span class="lab"><span>ko-fi/inlitx</span></span></a>
+				<button type="button" class="social" id="xmrCopy" aria-label="Copy Monero address"
+					data-address="44SECMEf3rfV228kpy3Gs48wLmLXnq231gAMG7ULYoCWBWLYLHdwYV7YFkhMk31DR5P7SRAyRPyhkYaehtgEoajASz7qubq"><svg class="i"><use href="#i-xmr"/></svg><span class="lab"><span data-i18n="xmr">copy monero</span></span></button>
+				<a class="social" target="_blank" rel="noopener" href="https://links.inlitx.xyz" aria-label="All my links"><svg class="i"><use href="#i-links"/></svg><span class="lab"><span>links.inlitx.xyz</span></span></a>
+			</div>
+
 		</div>
+
+		</div>
+
+		<section class="sec fade" id="projects" style="--i:0">
+			<h2><span data-i18n="projects">things i've made</span></h2>
+			<ul class="list">
+				<li class="proj" data-peek="./static/img/projects/inlitx-apps.webp?v=69">
+					<a target="_blank" rel="noreferrer" href="https://inlitxapps.github.io/">
+						<b>Inlitx Apps</b><i class="dots"></i><span class="desc" data-i18n="d_apps">home for all my apps</span>
+						<span class="metas"><span class="meta" title="GitHub stars, all projects"><svg class="i"><use href="#i-star"/></svg><span data-stat="stars">4.8k</span></span><span class="meta dl" title="downloads"><svg class="i"><use href="#i-dl"/></svg><span data-stat="downloads">89.3k</span></span></span>
+					</a>
+				</li>
+				<li class="proj" data-peek="./static/img/projects/gymmane.webp?v=69">
+					<a target="_blank" rel="noreferrer" href="https://inlitx.github.io/GymMane/">
+						<b>GymMane</b><i class="dots"></i><span class="desc" data-i18n="d_gym">offline gym tracker</span>
+						<span class="metas"><span class="meta" title="GitHub stars"><svg class="i"><use href="#i-star"/></svg><span data-stat="stars-gymmane">2.5k</span></span><span class="meta dl" title="downloads"><svg class="i"><use href="#i-dl"/></svg><span data-stat="downloads-gymmane">48.8k</span></span></span>
+					</a>
+				</li>
+				<li class="proj" data-peek="./static/img/projects/streak.webp?v=69">
+					<a target="_blank" rel="noreferrer" href="https://inlitx.github.io/streak/">
+						<b>streak</b><i class="dots"></i><span class="desc" data-i18n="d_streak">habit tracker, no account</span>
+						<span class="metas"><span class="meta" title="GitHub stars"><svg class="i"><use href="#i-star"/></svg><span data-stat="stars-streak">1.3k</span></span><span class="meta dl" title="downloads"><svg class="i"><use href="#i-dl"/></svg><span data-stat="downloads-streak">40.3k</span></span></span>
+					</a>
+				</li>
+				<li class="proj" data-peek="./static/img/projects/obsidian-gallery.webp?v=69">
+					<a target="_blank" rel="noreferrer" href="https://obsidian.inlitx.xyz/">
+						<b>Obsidian Gallery</b><i class="dots"></i><span class="desc" data-i18n="d_obs">dashboards for your vault</span>
+						<span class="metas"><span class="meta" title="GitHub stars"><svg class="i"><use href="#i-star"/></svg><span data-stat="stars-obsidian">897</span></span></span>
+					</a>
+				</li>
+				<li class="proj more">
+					<a target="_blank" rel="noopener" href="https://github.com/InlitX?tab=repositories">
+						<b data-i18n="more">more</b><i class="dots"></i><span class="desc" data-i18n="d_more">everything else on github</span>
+						<span class="metas"><span class="meta">↗</span></span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="sec fade" id="activity" style="--i:0">
+			<h2><span data-i18n="activity">what i'm up to</span> <a target="_blank" rel="noopener" href="https://github.com/InlitX">@InlitX</a></h2>
+			<div class="heat" id="heat" role="img" aria-label="GitHub contribution graph" data-src="./static/data/contrib.json">
+				<div class="heatGrid" id="heatGrid" data-snow></div>
+			</div>
+			<div class="heatFoot">
+				<span id="heatInfo" aria-live="polite"></span>
+				<span class="legend" aria-hidden="true"><span data-i18n="less">less</span><i data-l="0"></i><i data-l="1"></i><i data-l="2"></i><i data-l="3"></i><i data-l="4"></i><span data-i18n="more2">more</span></span>
+			</div>
+			<ul class="feed" id="feed" hidden></ul>
+		</section>
+
+		<footer class="fade" style="--i:0">
+			<div class="sig" id="sig" role="img" aria-label="InlitX signature">
+				<canvas class="sigBase" aria-hidden="true"></canvas>
+				<canvas class="sigOver" aria-hidden="true"></canvas>
+				<img class="signature" src="./static/img/signature.webp?v=69" alt="" decoding="async">
+			</div>
+			<div class="foot">
+				<span>© <span id="year">2026</span> InlitX · <span class="clock" id="clock">--:--:--</span></span>
+				<span class="toggles">
+					<button type="button" class="tool lang" id="langBtn" aria-label="Language">en</button>
+					<button type="button" class="tool on" id="sfxBtn" aria-pressed="true" aria-label="Interface sounds">sfx</button>
+					<button type="button" class="tool on" id="snowBtn" aria-pressed="true" aria-label="Snow" hidden>snow</button>
+				</span>
+			</div>
+		</footer>
 
 	</main>
 
-	<div class="tc">
-		<div class="tc-main">
-			<img class="tc-img" src="" alt="">
-		</div>
-	</div>
+	<div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+	<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-	<script src="./static/js/shapes-data.js?v=65"></script>
-	<script src="./static/js/morph.js?v=65"></script>
-	<script src="./static/js/script.js?v=69"></script>
-	<script src="./static/js/skills.js?v=66"></script>
-	<script src="./static/js/player.js?v=68"></script>
-	<script src="./static/js/signature.js?v=7"></script>
-	<script src="./static/js/contrib.js?v=4"></script>
-	<script type="module" src="./static/js/sky.js?v=4"></script>
+	<script src="./static/js/calm.js?v=23"></script>
+	<script src="./static/js/snow.js?v=10"></script>
+	<script src="./static/js/signature.js?v=13"></script>
 </body>
 
 </html>
