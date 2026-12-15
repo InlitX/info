@@ -29,7 +29,7 @@ async function all(url) {
 
 const fmt = (n) => {
 	if (n < 1000) return String(n);
-	if (n < 10000) return `${Math.floor(n / 100) / 10}k`.replace(".0k", "k");
+	if (n < 100000) return `${Math.floor(n / 100) / 10}k`.replace(".0k", "k");
 	return `${Math.floor(n / 1000)}k`;
 };
 
