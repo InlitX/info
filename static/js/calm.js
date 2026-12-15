@@ -19,6 +19,7 @@
 			personal: "personal",
 			more: "more",
 			d_more: "everything else on github",
+			recent: "recent",
 			less: "less",
 			more2: "more",
 			copied: "monero address copied",
@@ -44,6 +45,7 @@
 			personal: "personal",
 			more: "más",
 			d_more: "todo lo demás en github",
+			recent: "reciente",
 			less: "menos",
 			more2: "más",
 			copied: "dirección de monero copiada",
@@ -320,12 +322,10 @@
 
 	/* ---------- music: the old record player ---------- */
 	const PLAYLIST = [
-		["Zin Li Fik", "ValerieBlud", "valerieblud-zin-li-fik"],
-		["Sum 2 Prove", "Lil Baby", "lil-baby-sum-2-prove"],
-		["The Box", "Roddy Ricch", "roddy-ricch-the-box"],
-		["Jealousy", "Rubii", "rubii-jealousy"],
-		["Sin Tanto Royo", "Luis Tito", "luis-tito-sin-tanto-royo"],
-		["Mélancolique", "Assia", "assia-melancolique"],
+		["Cloud Watching", "Purrple Cat", "purrple-cat-cloud-watching"],
+		["Ultra Deep Field", "Stellardrone", "stellardrone-ultra-deep-field"],
+		["Quiet Night", "Purrple Cat", "purrple-cat-quiet-night"],
+		["This Pain Is Soft but Here", "Loyalty Freak Music", "loyalty-freak-this-pain-is-soft"],
 	];
 	const audio = new Audio();
 	audio.preload = "none";
@@ -590,6 +590,13 @@
 			render();
 			onLang.push(render);
 			feed.hidden = false;
+			const btn = $("feedToggle"), wrap = $("feedWrap");
+			btn.hidden = false;
+			btn.addEventListener("click", () => {
+				const open = btn.getAttribute("aria-expanded") !== "true";
+				btn.setAttribute("aria-expanded", String(open));
+				wrap.classList.toggle("shut", !open);
+			});
 		});
 	})();
 

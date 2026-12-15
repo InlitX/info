@@ -804,9 +804,65 @@ body.audioOn .vinylArm {
 	display: none;
 }
 
+.feedToggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: 18px;
+	font-family: var(--mono);
+	font-size: 11.5px;
+	color: var(--faint);
+	transition: color .25s;
+}
+
+.feedToggle[hidden] {
+	display: none;
+}
+
+.feedToggle:hover {
+	color: var(--muted);
+}
+
+.feedToggle .chev {
+	width: 11px;
+	height: 11px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.6;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	transition: transform .35s var(--ease);
+}
+
+.feedToggle[aria-expanded="false"] .chev {
+	transform: rotate(-90deg);
+}
+
+.feedWrap {
+	display: grid;
+	grid-template-rows: 1fr;
+	opacity: 1;
+	transition: grid-template-rows .45s var(--ease), opacity .3s;
+}
+
+.feedWrap.shut {
+	grid-template-rows: 0fr;
+	opacity: 0;
+}
+
+.feedWrap > .feed {
+	overflow: hidden;
+	min-height: 0;
+}
+
+.feedWrap.shut > .feed {
+	visibility: hidden;
+	transition: visibility 0s .45s;
+}
+
 .feed {
 	list-style: none;
-	margin: 18px 0 0;
+	margin: 6px 0 0;
 	padding: 0;
 }
 
